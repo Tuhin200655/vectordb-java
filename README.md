@@ -244,8 +244,6 @@ curl "http://localhost:8080/benchmark?v=0.9,0.8,0.7,0.6,0.1,0.1,0.1,0.1,0.1,0.1,
 
 **Tuhin Santra**  
 - GitHub: [@Tuhin200655](https://github.com/Tuhin200655)  
-- Email: tuhinsantra200655@gmail.com
-
 ---
 
 ## License
