@@ -1,5 +1,15 @@
 # VectorDB — High-Performance Vector Database & Local RAG Engine in Pure Java
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-2F5D50?style=for-the-badge)
+
 A complete, zero-dependency **Vector Database** and **Retrieval-Augmented Generation (RAG)** engine built from scratch in **Java** using only the JDK standard library (`com.sun.net.httpserver.HttpServer`, `java.net.http.HttpClient`, Java records, and virtual threads).
 
 The system implements **HNSW (Hierarchical Navigable Small World)**, **KD-Tree**, and **Brute Force** nearest-neighbor search side-by-side, exposes a full REST API, and includes an interactive web dashboard with a live **2D PCA semantic scatter plot**, algorithm latency benchmarking, and local LLM-powered document Q&A via **Ollama**.
